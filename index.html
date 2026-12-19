@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="إليها للأزهار: بوكيهات ورد، ورد ستان، شوكولاتة، كاندي ودباديب بتنسيق يدوي وتوصيل لحد باب البيت.">
+  <meta name="theme-color" content="#2f5d46">
+  <title>إليها للأزهار</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <a href="https://wa.me/201061913677" target="_blank" rel="noopener noreferrer">توصيل لحد باب البيت - اطلب على واتساب</a>
+  </div>
+
+  <header class="header">
+    <a href="#top" class="brand" aria-label="إليها للأزهار - الرئيسية">
+      <span class="brand__logo">
+        <img class="brand__bg" src="image/logo-word.svg" alt="">
+      </span>
+      <span class="brand__text">
+        <h3>للأزهار</h3>
+      </span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="القائمة الرئيسية">
+      <a href="#top">الرئيسية</a>
+      <a href="#products">المنتجات</a>
+      <a href="#how">طريقة الطلب</a>
+      <a href="#about">من نحن</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+
+    <button type="button" class="menu-btn" id="menuBtn" aria-label="القائمة" aria-expanded="false" aria-controls="nav">&#9776;</button>
+  </header>
+
+  <main id="top">
+
+    <!-- ==================== الهيرو ==================== -->
+    <section class="hero">
+      <div class="hero-section">
+        <p class="hero__small">هدية تلمس القلب من أول نظرة</p>
+        <h1>كل بوكيه هنا ليه حكاية حلوة</h1>
+        <p class="hero__text">ورد ساتان، شوكولاتة، وكاندي</p>
+      </div>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="https://wa.me/201061913677" target="_blank" rel="noopener noreferrer">اطلب الآن</a>
+        <a class="btn btn--outline" href="#products">شوف المنتجات</a>
+      </div>
+    </section>
+
+    <!-- شريط الثقة -->
+    <div class="trust">
+      <div class="trust__item">
+        <span class="trust__icon" aria-hidden="true">🚚</span>
+        <div><strong>توصيل لحد الباب</strong><span>في ميعادك وبأحسن حالة</span></div>
+      </div>
+      <div class="trust__item">
+        <span class="trust__icon" aria-hidden="true">💐</span>
+        <div><strong>تنسيق يدوي</strong><span>كل بوكيه بيتعمل بعناية</span></div>
+      </div>
+      <div class="trust__item">
+        <span class="trust__icon" aria-hidden="true">💌</span>
+        <div><strong>كارت إهداء</strong><span>بكلامك إنت</span></div>
+      </div>
+    </div>
+
+    <!-- ==================== المنتجات ==================== -->
+    <section class="section products-section" id="products">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">اختار على ذوقك</span>
+          <h2 class="section-title">تشكيلة معمولـة بحب لكل مناسبة</h2>
+          <p class="section-subtitle">ورد طبيعي، ستان، شوكولاتة وكاندي.. اختار الهدية اللي تفرح قلب اللي بتحبه</p>
+        </div>
+
+        <div class="shop-tools">
+          <div class="search-box">
+            <input type="search" id="productSearch" placeholder="ابحث عن منتج..." aria-label="ابحث عن منتج" autocomplete="off">
+          </div>
+          <select class="sort-select" id="productSort" aria-label="ترتيب المنتجات">
+            <option value="default">الترتيب الافتراضي</option>
+            <option value="price-asc">السعر: الأقل أولاً</option>
+            <option value="price-desc">السعر: الأعلى أولاً</option>
+          </select>
+        </div>
+
+        <div class="filter-buttons" role="group" aria-label="أقسام المنتجات">
+          <button type="button" class="filter-btn active" data-filter="all">الكل</button>
+          <button type="button" class="filter-btn" data-filter="bouquets">بوكيهات ورد</button>
+          <button type="button" class="filter-btn" data-filter="satin">ورد ستان</button>
+          <button type="button" class="filter-btn" data-filter="artificial">ورد صناعي</button>
+          <button type="button" class="filter-btn" data-filter="chocolate">شوكولاتة</button>
+          <button type="button" class="filter-btn" data-filter="candy">كاندي</button>
+          <button type="button" class="filter-btn" data-filter="bears">دباديب</button>
+        </div>
+
+        <p class="results-count" id="resultsCount" aria-live="polite"></p>
+
+        <div class="products-grid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== طريقة الطلب ==================== -->
+    <section class="section steps-section" id="how">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">سهلة وسريعة</span>
+          <h2 class="section-title">تطلب هديتك في 3 خطوات</h2>
+        </div>
+        <div class="steps-grid">
+          <div class="step">
+            <h3>اختار هديتك</h3>
+            <p>تصفح المنتجات واختار اللي يعجبك، أو احكيلنا فكرتك ونعملها مخصوص.</p>
+          </div>
+          <div class="step">
+            <h3>ابعتلنا على واتساب</h3>
+            <p>اضغط "اطلب" وهتوصلنا الرسالة جاهزة، وإحنا نأكد التفاصيل وميعاد التوصيل.</p>
+          </div>
+          <div class="step">
+            <h3>استلم وافرح</h3>
+            <p>بنجهز الهدية ونوصلها لحد الباب، وتقدر تضيف كارت بكلامك.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== من نحن ==================== -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+
+        <div class="about-content">
+          <span class="section-tag">حكايتنا</span>
+          <h2 class="section-title">كل بوكيه بنعمله كأنه رايح لحد غالي علينا</h2>
+          <p class="about-text">
+            في <strong>إليها للأزهار</strong> بنؤمن إن الهدية مش مجرد ورد أو شوكولاتة، دي رسالة بتوصل إحساسك من أول نظرة. عشان كده بنجمع بين الورد الستان اليدوي، الشوكولاتة والكاندي في تنسيقات معمولـة بحب وذوق.
+          </p>
+          <p class="about-text">
+            بنختار كل تفصيلة بعناية، من أول لون الورد لحد لفة الورق وشريط الستان وكارت الإهداء، عشان هديتك توصل بأجمل شكل وتفضل ذكرى حلوة.
+          </p>
+
+          <div class="about-highlights">
+            <div class="highlight-box">
+              <strong>تصميم على ذوقك</strong>
+              <span>تقدر تختار الألوان والتغليف وتضيف كارت إهداء بكلامك</span>
+            </div>
+            <div class="highlight-box">
+              <strong>توصيل بعناية</strong>
+              <span>بنوصل طلبك في ميعاده وبأحسن حالة لحد باب البيت</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-visual">
+          <div class="about-card">
+            <h3>ليه تختار إليـها للأزهار؟</h3>
+            <ul class="about-list">
+              <li>تنسيق يدوي متقن وتفاصيل رايقة لكل مناسبة</li>
+              <li>تشكيلة متنوعة بين الورد الستان، الشوكولاتة والكاندي</li>
+              <li>مرونة كاملة في تعديل البوكيه حسب ميزانيتك وذوقك</li>
+              <li>رد سريع ومتابعة خطوة بخطوة لحد ما الهدية توصل</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== الأسئلة الشائعة ==================== -->
+    <section class="section faq-section" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">أسئلة شائعة</span>
+          <h2 class="section-title">عندك سؤال؟</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>هل أقدر أغير في البوكيه حسب ذوقي؟</summary>
+            <p>طبعاً. تقدر تختار الألوان والتغليف والميزانية، ابعتلنا فكرتك على واتساب ونظبطها معاك.</p>
+          </details>
+          <details class="faq-item">
+            <summary>أطلب قبل الميعاد بقد إيه؟</summary>
+            <p>كل ما كلمتنا بدري كان أحسن، خصوصاً في الطلبات المخصوصة. ابعتلنا ميعادك ونأكد لك.</p>
+          </details>
+          <details class="faq-item">
+            <summary>هل بتوصلوا لحد البيت؟</summary>
+            <p>أيوه، بنوصل لحد باب البيت. ابعتلنا عنوانك على واتساب ونأكد لك تكلفة التوصيل وميعاده.</p>
+          </details>
+          <details class="faq-item">
+            <summary>أقدر أضيف كارت إهداء؟</summary>
+            <p>أكيد، اكتبلنا الكلام اللي تحبه ونكتبه في كارت مع الهدية.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== تواصل معنا ==================== -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+
+        <div class="section-header">
+          <span class="section-tag">تواصل معنا</span>
+          <h2 class="section-title">محتاج مساعدة أو عايز بوكيه مخصوص؟</h2>
+          <p class="section-subtitle">ابعت لنا تفاصيل هديتك أو كلمنا مباشرة على واتساب وهنساعدك تختار الأنسب لمناسبتك.</p>
+        </div>
+
+        <div class="contact-grid">
+
+          <div class="contact-info-card">
+            <h3>كلمنا في أي وقت</h3>
+            <p class="contact-note">متاحين للرد على استفساراتكم وتنفيذ الطلبات الخاصة يومياً.</p>
+
+            <div class="contact-item">
+              <span class="contact-label">واتساب ومكالمات</span>
+              <a href="https://wa.me/201061913677" target="_blank" rel="noopener noreferrer" class="contact-link" dir="ltr">01061913677</a>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-label">إنستجرام</span>
+              <a href="https://www.instagram.com/ilaiha_store" target="_blank" rel="noopener noreferrer" class="contact-link" dir="ltr">@ilaiha_store</a>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-label">مواعيد العمل</span>
+              <span class="contact-value">يومياً من 10 صباحاً حتى 10 مساءً</span>
+            </div>
+
+            <a href="https://wa.me/201061913677?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%A5%D9%84%D9%8A%D9%80%D9%87%D8%A7%20%D9%84%D9%84%D8%A3%D8%B2%D9%87%D8%A7%D8%B1%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A8%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A8%D9%88%D9%83%D9%8A%D9%87" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
+              تواصل سريع على واتساب
+            </a>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="clientName">الاسم</label>
+              <input type="text" id="clientName" placeholder="اكتب اسمك هنا" autocomplete="name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="clientPhone">رقم الموبايل / واتساب</label>
+              <input type="tel" id="clientPhone" placeholder="01*********" inputmode="tel" autocomplete="tel" dir="ltr" required>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="clientOccasion">المناسبة</label>
+                <select id="clientOccasion">
+                  <option value="">اختياري</option>
+                  <option>عيد ميلاد</option>
+                  <option>خطوبة / فرح</option>
+                  <option>تخرج / نجاح</option>
+                  <option>عيد الأم</option>
+                  <option>مولود جديد</option>
+                  <option>اعتذار / صلح</option>
+                  <option>هدية بدون مناسبة</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="clientDate">ميعاد التوصيل</label>
+                <input type="date" id="clientDate">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="clientMessage">تفاصيل البوكيه أو رسالتك</label>
+              <textarea id="clientMessage" rows="4" placeholder="اكتب نوع البوكيه (ورد ستان، شوكولاتة، كاندي) أو الألوان اللي تحبها..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">إرسال الطلب عبر واتساب</button>
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <p class="footer-brand">إليـها للأزهار</p>
+      <p class="footer-text">تابعنا أو تواصل معانا مباشرة للطلبات والاستفسارات.</p>
+
+      <div class="social-links" aria-label="حسابات التواصل">
+        <a class="social-btn whatsapp" href="https://wa.me/201061913677" target="_blank" rel="noopener noreferrer" aria-label="واتساب">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+            <path d="M12.04 2C6.58 2 2.15 6.43 2.15 11.89c0 1.75.46 3.45 1.32 4.95L2 22l5.33-1.4a9.84 9.84 0 0 0 4.71 1.2h.01c5.46 0 9.89-4.43 9.89-9.89 0-2.64-1.03-5.12-2.9-6.99A9.82 9.82 0 0 0 12.04 2zm5.77 14.02c-.24.68-1.4 1.3-1.93 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.66-.61-2.92-1.26-4.83-4.2-4.98-4.4-.15-.2-1.19-1.58-1.19-3.02s.75-2.14 1.02-2.43c.27-.29.59-.36.79-.36.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.83 2.03.9 2.18.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.35 1.46.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.66-.15.27.1 1.71.81 2 .95.29.15.49.22.56.34.07.12.07.7-.17 1.38z"/>
+          </svg>
+        </a>
+
+        <a class="social-btn instagram" href="https://www.instagram.com/ilaiha_store" target="_blank" rel="noopener noreferrer" aria-label="إنستجرام">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+            <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25zM12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
+          </svg>
+        </a>
+
+        <a class="social-btn facebook" href="https://www.facebook.com/share/g/1AFM8WehjX/" target="_blank" rel="noopener noreferrer" aria-label="فيسبوك">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+            <path d="M13.5 9H16V6h-2.5C11.57 6 10 7.57 10 9.5V12H8v3h2v7h3v-7h2.2l.8-3H13V9.5c0-.28.22-.5.5-.5z"/>
+          </svg>
+        </a>
+      </div>
+
+      <p class="footer-copy">© 2026 إليـها للأزهار. جميع الحقوق محفوظة.</p>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/201061913677" target="_blank" rel="noopener noreferrer" aria-label="كلمنا على واتساب">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.15 6.43 2.15 11.89c0 1.75.46 3.45 1.32 4.95L2 22l5.33-1.4a9.84 9.84 0 0 0 4.71 1.2h.01c5.46 0 9.89-4.43 9.89-9.89 0-2.64-1.03-5.12-2.9-6.99A9.82 9.82 0 0 0 12.04 2zm5.77 14.02c-.24.68-1.4 1.3-1.93 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.66-.61-2.92-1.26-4.83-4.2-4.98-4.4-.15-.2-1.19-1.58-1.19-3.02s.75-2.14 1.02-2.43c.27-.29.59-.36.79-.36.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.83 2.03.9 2.18.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.35 1.46.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.66-.15.27.1 1.71.81 2 .95.29.15.49.22.56.34.07.12.07.7-.17 1.38z"/>
+    </svg>
+  </a>
+
+  <script src="app.js"></script>
+</body>
+</html>

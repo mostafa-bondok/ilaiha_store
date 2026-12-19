@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>لوحة تحكم | إليها للأزهار</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<section id="login" class="login"><form id="loginForm" class="card">
+  <h2>لوحة تحكم إليـها</h2><div class="fg"><label for="pw">كلمة السر</label><input type="password" id="pw" autofocus required></div>
+  <p id="loginErr" class="err"></p><button class="btn-primary">دخول</button></form></section>
+
+<div id="app" class="app hidden">
+  <aside class="sidebar"><div class="brand">إليـها <small>للأزهار</small></div>
+    <button class="sb" data-tab="dash">نظرة عامة</button><button class="sb" data-tab="prods">المنتجات</button>
+    <button class="sb" data-tab="ords">الطلبات</button><button class="sb" data-tab="sets">الإعدادات</button>
+    <a class="sb" href="index.html" target="_blank" rel="noopener">عرض الموقع ↗</a><button class="sb" id="logout">خروج</button></aside>
+  <main class="content"><section class="panel" id="p-dash"></section><section class="panel hidden" id="p-prods"></section>
+    <section class="panel hidden" id="p-ords"></section><section class="panel hidden" id="p-sets"></section></main>
+</div>
+
+<dialog id="pdlg"><form id="pform" class="form" novalidate><h3 id="pdlgT">منتج</h3><input type="hidden" name="id">
+  <div class="fg"><label>اسم المنتج</label><input name="name" placeholder="مثال: بوكيه همسة ورد" required></div>
+  <div class="two"><div class="fg"><label>السعر (ج.م)</label><input name="price" type="number" min="1" required></div>
+  <div class="fg"><label>القسم</label><select name="category"><option value="bouquets">بوكيهات ورد</option><option value="satin">ورد ستان</option><option value="artificial">ورد صناعي</option><option value="chocolate">شوكولاتة</option><option value="candy">كاندي</option><option value="bears">دباديب</option></select></div></div>
+  <div class="two"><div class="fg"><label>الشارة</label><select name="badge"><option value="">بدون شارة</option><option value="popular">الأكثر طلباً</option><option value="new">جديد</option></select></div>
+  <div class="fg"><label>صورة المنتج</label><input type="file" id="pfile" accept="image/*"></div></div>
+  <img id="ppre" class="pre" alt="">
+  <div class="fg"><label>الوصف</label><textarea name="desc" rows="3" required></textarea></div>
+  <label class="chk"><input type="checkbox" name="visible" checked> <span>إظهار المنتج في المتجر</span></label>
+  <p class="fb" id="pfb"></p>
+  <div class="btns"><button class="btn-primary">حفظ</button><button type="button" class="btn-secondary" data-close>إلغاء</button></div></form></dialog>
+
+<dialog id="odlg"><form id="oform" class="form"><h3>تسجيل طلب</h3>
+  <div class="two"><div class="fg"><label>اسم العميل</label><input name="name" required></div><div class="fg"><label>الموبايل</label><input name="phone" type="tel" dir="ltr" required></div></div>
+  <div class="two"><div class="fg"><label>المنتج</label><select name="product" id="oprod"></select></div><div class="fg"><label>الكمية</label><input name="qty" type="number" min="1" value="1"></div></div>
+  <div class="two"><div class="fg"><label>الإجمالي (ج.م)</label><input name="total" id="ototal" type="number" min="0" required></div><div class="fg"><label>ميعاد التوصيل</label><input name="due" type="date"></div></div>
+  <div class="fg"><label>العنوان</label><input name="addr"></div>
+  <div class="fg"><label>ملاحظات (كارت إهداء، ألوان...)</label><textarea name="notes" rows="2"></textarea></div>
+  <div class="btns"><button class="btn-primary">حفظ الطلب</button><button type="button" class="btn-secondary" data-close>إلغاء</button></div></form></dialog>
+<script src="admin.js"></script>
+</body></html>
